@@ -1,6 +1,6 @@
 # Simulateur de stationnement
 
-Version : 1.0.0 (2026-12-25)
+Version : 1.0.1 (2026-12-25)
 
 Ancien nom : Parking Master. Les clés de sauvegarde gardent l’ancien nom.
 
@@ -64,7 +64,7 @@ La caméra se rapproche quand un mur, un pilier ou un arbre passe derrière la v
 Servir le dossier `public/web/` puis ouvrir `loisirs/simulateur-stationnement/index.html` (modules ES : le double-clic ne marche pas) :
 
 ```
-npx --yes http-server . -p 5180 -c-1 -o
+python -m http.server 8000
 ```
 
 ## Tests
